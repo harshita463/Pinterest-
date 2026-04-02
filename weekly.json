@@ -1,0 +1,69 @@
+{
+  "week_label": "Week ending Apr 2, 2026",
+
+  "metrics": {
+    "impressions":      { "value": 2400000, "prev": 2033898 },
+    "saves":            { "value": 34210,   "prev": 30819 },
+    "clicks":           { "value": 12830,   "prev": 13365 },
+    "engaged_audience": { "value": 89400,   "prev": 84340 },
+    "pin_click_rate":   { "value": 3.2,     "prev": 3.2 },
+    "video_views":      { "value": 187000,  "prev": 145000 },
+    "new_followers":    { "value": 1240,    "prev": 1148 },
+    "avg_watch_time":   { "value": 14.2,    "prev": 16.2 }
+  },
+
+  "daily_trend": {
+    "labels": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "impressions": [310000, 280000, 350000, 420000, 390000, 480000, 370000],
+    "saves":       [4200,   3800,   5100,   6200,   5800,   7100,   5900]
+  },
+
+  "format_split": {
+    "labels": ["Idea pins", "Standard", "Video", "Carousel"],
+    "values": [42, 28, 22, 8]
+  },
+
+  "funnel": {
+    "impressions":  2400000,
+    "engaged":      89400,
+    "saves":        34210,
+    "clicks":       12830,
+    "conversions":  1400
+  },
+
+  "top_pins": [
+    { "name": "Spring mood board",      "saves": 8200 },
+    { "name": "Minimal home office",    "saves": 6040 },
+    { "name": "5-min breakfast idea",   "saves": 4750 },
+    { "name": "Capsule wardrobe tips",  "saves": 3620 },
+    { "name": "Night skincare routine", "saves": 2550 }
+  ],
+
+  "audience": {
+    "age_labels": ["18–24", "25–34", "35–44", "45–54", "55+"],
+    "age_values": [18, 38, 24, 12, 8],
+    "top_age":     "25–34",
+    "top_gender":  "Women 76%",
+    "top_country": "United States"
+  },
+
+  "insights": {
+    "working": [
+      "Idea pins driving 3x more saves than standard pins",
+      "Video content up 29% — algorithm favoring short-form",
+      "Seasonal keywords (spring, refresh) boosting reach",
+      "Boards with 20+ pins rank higher in search"
+    ],
+    "fix": [
+      "Outbound clicks dropped 4% — add CTAs to descriptions",
+      "Video watch time fell 2s — hook must land in first 2s",
+      "Carousel format underused vs its engagement potential",
+      "Posting frequency dropped to 3x/day — aim for 5–7x"
+    ],
+    "actions": [
+      "Pin at 8–11 PM local time — peak Pinterest session hours",
+      "Add text overlay to top 3 images — lifts save rate ~23%",
+      "Create a Spring 2026 board cluster — trending theme"
+    ]
+  }
+}
